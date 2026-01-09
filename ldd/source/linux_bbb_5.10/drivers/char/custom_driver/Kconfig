@@ -1,0 +1,5 @@
+menu "CUSTOM MODULE CHAR DRIVER"
+config CUSTOM_HELLOWORLD
+	tristate "hellow world support"
+	default n
+endmenu
